@@ -1,0 +1,15 @@
+# 香港备份线：晚间往往比美线更稳，可单独保留一条做备用
+name: 香港务实档
+preset: pragmatic
+target:
+  country: HK
+  state: null
+count: 1
+strategy: until_first
+hard:
+  speed_min_mbps: 2.0
+  ippure_score_max: 10
+prefer:
+  isp_class: infra_first
+  rank_by: speed
+pool_queries: ["Hong Kong", "Kowloon", "Tsuen Wan"]

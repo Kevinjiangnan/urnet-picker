@@ -1,0 +1,16 @@
+# 加州严格档：要求 IPPure ≤5、测速中位 ≥4 Mbps；扫完预算后按速度择优
+name: 加州严格档
+preset: strict
+target:
+  country: US
+  state: California
+count: 1
+strategy: whole_pool
+hard:
+  ippure_score_max: 5
+  speed_min_mbps: 4.0
+  speed_runs: 3
+prefer:
+  isp_class: infra_first
+  rank_by: speed
+pool_queries: ["Fresno", "Stockton", "Bakersfield", "San Jose"]

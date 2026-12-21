@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "urnet-picker"
+version = "0.1.0"
+description = "Local-first URnetwork residential exit picker: scan pools, verify real residential exits, lock sessions and export Clash-ready YAML."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "urnet-picker contributors" }]
+keywords = ["urnetwork", "clash", "flclash", "proxy", "residential-ip", "local-first"]
+classifiers = [
+  "Environment :: Console",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: Microsoft :: Windows",
+  "Operating System :: POSIX :: Linux",
+  "Operating System :: MacOS",
+  "Programming Language :: Python :: 3",
+  "Topic :: Internet :: Proxy Servers",
+]
+dependencies = ["requests>=2.28", "PyYAML>=6.0"]
+
+[project.scripts]
+urnet = "urnet_picker.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+urnet_picker = ["web/static/*"]

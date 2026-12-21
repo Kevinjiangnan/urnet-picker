@@ -1,0 +1,21 @@
+# 美国务实档：默认目标；适合首次筛选或日常换血
+name: 美国务实档
+preset: pragmatic
+target:
+  country: US
+  state: null
+count: 1
+strategy: until_first
+hard:
+  ip_checks: 3
+  geo_sources: [ippure, ipinfo]
+  residential: true
+  ippure_score_max: 10
+  blocklists: [blocklist_de, firehol, ipsum, spamhaus]
+  speed_min_mbps: 2.0
+  speed_runs: 3
+  speed_bytes: 5000000
+  latency_runs: 5
+prefer:
+  isp_class: infra_first
+  rank_by: speed
